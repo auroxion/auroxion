@@ -67,17 +67,5 @@
 
 ## Contact
 
-[chafiq.dev@gmail.com](mailto:kingofatlas@proton.me) · [@auroxion](https://t.me/auroxion) on Telegram · [@auroxion](https://github.com/auroxion) on GitHub
+[kingofatlas@proton.me](mailto:kingofatlas@proton.me) · [@auroxion](https://t.me/auroxion) on Telegram · [@auroxion](https://github.com/auroxion) on GitHub
 
-
----
-
-<div align="center">
-<Sub>
-<a href="https://instagram.com/auroxion">Instagram</a> ·
-<a href="https://facebook.com/auroxion">Facebook</a> ·
-<a href="https://threads.net/@auroxion">Threads</a> ·
-<a href="https://reddit.com/user/auroxion">Reddit</a> ·
-<a href="https://aur.archlinux.org/account/auroxion">AUR</a>
-</Sub>
-</div>
